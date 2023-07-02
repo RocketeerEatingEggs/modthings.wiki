@@ -1,0 +1,1 @@
+In memory, you can make a MOD file's patterns go from 256 bytes per track to 192 with the right kind of compression. This MOD packer format applies that to files on disk. Nothing else is done with the packed files besides replacing the old MOD magic with a number of channels value.
